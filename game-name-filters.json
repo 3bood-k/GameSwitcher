@@ -11,12 +11,20 @@
     "pattern": "\\s*[-:]?\\s*\\b\\w+\\s+Edition\\b",
     "replace": "",
     "options": ["RightToLeft", "IgnoreCase"],
-    "enabled": true
+    "enabled": false
   },
   {
     "_comment": "Remove trademark/copyright symbols",
     "pattern": "[™®©℠℗]",
     "replace": "",
+    "enabled": true
+  },
+  {
+    "_comment": "Add [FOUND] to first e on the right",
+    "pattern": "e",
+    "replace": "[FOUND]",
+    "options": ["RightToLeft", "IgnoreCase"],
+    "count": 1,
     "enabled": true
   }
 ]
