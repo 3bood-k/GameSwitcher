@@ -1,0 +1,22 @@
+[
+  {
+    "_comment": "Remove unreleased game names",
+    "pattern": "\\b(?:demo|playtest|beta|alpha)\\b|open beta|network test|open network test|closed beta|early access",
+    "replace": "",
+    "options": ["RightToLeft", "IgnoreCase"],
+    "enabled": true
+  },
+  {
+    "_comment": "Remove special editions",
+    "pattern": "\\s*[-:]?\\s*\\b\\w+\\s+Edition\\b",
+    "replace": "",
+    "options": ["RightToLeft", "IgnoreCase"],
+    "enabled": true
+  },
+  {
+    "_comment": "Remove trademark/copyright symbols",
+    "pattern": "[™®©℠℗]",
+    "replace": "",
+    "enabled": true
+  }
+]
